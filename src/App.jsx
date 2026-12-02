@@ -10,6 +10,8 @@ import Club from "./Page/Club";
 import Retro from "./Page/Retro";
 import About from "./Page/About";
 import Contact from "./Page/Contact";
+import Cart from "./Page/cart";
+
 
 function App() {
   return (
@@ -24,6 +26,7 @@ function App() {
         <Route path="/retro" element={<Retro />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/cart" element={<Cart />} />
       </Routes>
 
       <Footer />

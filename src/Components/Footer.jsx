@@ -4,6 +4,7 @@ import {
   FaTwitter,
   FaYoutube,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -27,10 +28,26 @@ const Footer = () => {
           </h3>
 
           <ul className="space-y-3">
-            <li className="hover:text-red-500 cursor-pointer">National Teams</li>
-            <li className="hover:text-red-500 cursor-pointer">Club Jerseys</li>
-            <li className="hover:text-red-500 cursor-pointer">Retro Jerseys</li>
-            <li className="hover:text-red-500 cursor-pointer">Training Kits</li>
+            <li>
+            <Link
+            to="/national"
+            className="hover:text-red-500 cursor-pointer">National Teams
+            </Link>
+            </li>
+            
+            <li>
+            <Link
+            to="/Club"
+            className="hover:text-red-500 cursor-pointer">Club Jerseys
+            </Link>
+            </li>
+
+            <li>
+              <Link
+              to="/retro"
+             className="hover:text-red-500 cursor-pointer">Retro Jerseys
+            </Link>
+             </li>
           </ul>
         </div>
 

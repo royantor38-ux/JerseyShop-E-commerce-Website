@@ -10,7 +10,7 @@
     {
       "id": 2,
       "name": "Barcelona Home Jersey",
-      "price": 1500,
+      "price": 990,
       "image": "src/assets/Barcelona home kit.avif",
       "category": "club"
     },
@@ -31,7 +31,7 @@
     {
       "id": 5,
       "name": "Real Madrid Home Jersey",
-      "price": 1500,
+      "price": 1200,
       "image": "src/assets/Real-Madrid-Home-Authentic-Jersey-2025-26-Best-Price-Diamu.jpg",
       "category": "club"
     },
@@ -51,7 +51,7 @@
     },
     {
       "id": 8,
-      "name": "src/assets/Brazil-Home-Kit-World-Cup-football-Jersey-2022.png",
+      "name": "Brazil-Home-Kit-World-Cup-football-Jersey-2022.png",
       "price": 2000,
       "image": "src/assets/Brazil-2002-03-Home-Retro-Kit.jpg",
       "category": "retro"
@@ -68,20 +68,76 @@
       "name": "Manchester United 1999 Retro Jersey",
       "price": 2100,
       "image": "src/assets/Mancester home kit.avif",
-      "category": "retro"
+      "category": "club"
     },
     {
       "id": 11,
       "name": "England Home Jersey",
-      "price": 2100,
+      "price": 1250,
       "image": "src/assets/England-Home-Authentic-Jersey-World-Cup-Football-2026.jpg",
       "category": "national"
     },
     {
       "id": 12,
       "name": "Spain Home Jersey",
-      "price": 2100,
+      "price": 1750,
       "image": "src/assets/Spain home jersey.avif",
+      "category": "national"
+    },
+    {
+      "id": 13,
+      "name": "Portugal Home Jersey",
+      "price": 2100,
+      "image": "src/assets/portugal national.jpg",
+      "category": "national"
+    },
+    {
+      "id": 14,
+      "name": "Portugal Retro Jersey",
+      "price": 1100,
+      "image": "src/assets/Portugal retro.webp",
+      "category": "retro"
+    },
+    {
+      "id": 15,
+      "name": "Inter Miami Jersey",
+      "price": 999,
+      "image": "src/assets/Buy-Inter-miami-Home-2025-26-jersey.jpg",
+      "category": "club"
+    },
+    {
+      "id": 16,
+      "name": "Germany National Jersey",
+      "price": 800,
+      "image": "src/assets/Germany-Home-Authentic-Jersey-World-Cup-Football-2026-Shop-Now-Bangladesh.jpg",
+      "category": "national"
+    },
+    {
+      "id": 17,
+      "name": "Germany Retro Jersey",
+      "price": 1000,
+      "image": "src/assets/Germany-2000-2002-Home-Retro-Kit.jpg",
+      "category": "retro"
+    },
+    {
+      "id": 18,
+      "name": "Italy National Jersey",
+      "price": 990,
+      "image": "src/assets/Italy national jersey.jpg",
+      "category": "national"
+    },
+    {
+      "id": 19,
+      "name": "Maxico National Jersey",
+      "price": 750,
+      "image": "src/assets/Maxico national jersey.jpg",
+      "category": "national"
+    },
+    {
+      "id": 20,
+      "name": "Australia National Jersey",
+      "price": 1250,
+      "image": "src/assets/Australia national jersey.avif",
       "category": "national"
     }
   ]

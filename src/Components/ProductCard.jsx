@@ -1,4 +1,8 @@
+import { useCart } from "../context/CartContext";
+
 const ProductCard = ({ product }) => {
+const { addToCart } = useCart();
+
   if (!product) return null;
 
   return (
@@ -15,8 +19,10 @@ const ProductCard = ({ product }) => {
         <p className="text-red-600 font-semibold mt-2">
           ৳ {product.price}
         </p>
-
-        <button className="w-full mt-4 bg-red-600 text-white py-2 rounded-lg hover:bg-red-700">
+        
+        <button 
+        onClick={() => addToCart(product)}
+        className="w-full mt-4 bg-red-600 text-white py-2 rounded-lg hover:bg-red-700">
           Add to Cart
         </button>
       </div>
